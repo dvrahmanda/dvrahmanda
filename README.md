@@ -176,67 +176,6 @@ Design & Development Tools
 <code>Chart.js</code>
 <code>Flask</code>
 </details>
-
-🚩 EXPERIENCE CHECKPOINTS
-
-💻 Web Developer Intern
-
-Life Media — PT Sarana Insan Muda SelarasJune 2026 — Present
-
-Develop and improve the Billing Salam / UKOOMED web system.
-
-Audit code and fix issues in payment and Superadmin dashboard modules.
-
-Support full-stack development, database handling, and system design.
-
-Create user manuals and technical documentation.
-
-Create thermal-printer setup and usage guidance.
-
-🏦 General Treasurer
-
-English Club — Politeknik Negeri Malang, PSDKU KediriMay 2025 — Present
-
-Manage organizational financial administration and transaction records.
-
-Coordinate with committee members in executing organizational programs.
-
-Prepare financial reports and documentation.
-
-📦 Advocacy Department Member
-
-English Club — Politeknik Negeri Malang, PSDKU KediriNovember 2025 — Present
-
-Manage organization inventory.
-
-Maintain organization member data.
-
-Support member-related organizational activities.
-
-🏅 ACHIEVEMENTS UNLOCKED
-
-<div align="center">
-
-Certificate
-
-Issuer
-
-Earned
-
-Python Essentials 1
-
-Cisco Networking Academy × Python Institute
-
-August 29, 2025
-
-Introduction to Data Science
-
-Cisco Networking Academy
-
-May 13, 2025
-
-</div>
-
 📊 PLAYER STATISTICS
 
 <div align="center">
